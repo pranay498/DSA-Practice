@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2799-count-complete-subarrays-in-an-array](https://github.com/pranay498/DSA-Practice/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/pranay498/DSA-Practice/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/pranay498/DSA-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [4024-nearest-available-drone](https://github.com/pranay498/DSA-Practice/tree/master/4024-nearest-available-drone) |
 ## Binary Search
 |  |
 | ------- |
@@ -369,4 +370,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/pranay498/DSA-Practice/tree/master/2125-number-of-laser-beams-in-a-bank) |
+## Enumeration
+|  |
+| ------- |
+| [4024-nearest-available-drone](https://github.com/pranay498/DSA-Practice/tree/master/4024-nearest-available-drone) |
 <!---LeetCode Topics End-->
