@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2028-find-missing-observations](https://github.com/pranay498/DSA-Practice/tree/master/2028-find-missing-observations) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/pranay498/DSA-Practice/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/pranay498/DSA-Practice/tree/master/2575-find-the-divisibility-array-of-a-string) |
+| [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/pranay498/DSA-Practice/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 ## Greedy
 |  |
 | ------- |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2707-extra-characters-in-a-string](https://github.com/pranay498/DSA-Practice/tree/master/2707-extra-characters-in-a-string) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/pranay498/DSA-Practice/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/pranay498/DSA-Practice/tree/master/2799-count-complete-subarrays-in-an-array) |
+| [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/pranay498/DSA-Practice/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/pranay498/DSA-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Binary Search
 |  |
