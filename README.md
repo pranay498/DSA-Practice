@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/pranay498/DSA-Practice/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/pranay498/DSA-Practice/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/pranay498/DSA-Practice/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
+| [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/pranay498/DSA-Practice/tree/master/3375-minimum-operations-to-make-array-values-equal-to-k) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/pranay498/DSA-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [4024-nearest-available-drone](https://github.com/pranay498/DSA-Practice/tree/master/4024-nearest-available-drone) |
 ## Binary Search
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2707-extra-characters-in-a-string](https://github.com/pranay498/DSA-Practice/tree/master/2707-extra-characters-in-a-string) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/pranay498/DSA-Practice/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/pranay498/DSA-Practice/tree/master/3085-minimum-deletions-to-make-string-k-special) |
+| [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/pranay498/DSA-Practice/tree/master/3375-minimum-operations-to-make-array-values-equal-to-k) |
 ## Design
 |  |
 | ------- |
