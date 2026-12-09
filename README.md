@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1513-number-of-substrings-with-only-1s](https://github.com/pranay498/DSA-Practice/tree/master/1513-number-of-substrings-with-only-1s) |
 | [2028-find-missing-observations](https://github.com/pranay498/DSA-Practice/tree/master/2028-find-missing-observations) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/pranay498/DSA-Practice/tree/master/2125-number-of-laser-beams-in-a-bank) |
+| [2396-strictly-palindromic-number](https://github.com/pranay498/DSA-Practice/tree/master/2396-strictly-palindromic-number) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/pranay498/DSA-Practice/tree/master/2575-find-the-divisibility-array-of-a-string) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/pranay498/DSA-Practice/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/pranay498/DSA-Practice/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/pranay498/DSA-Practice/tree/master/0075-sort-colors) |
 | [0633-sum-of-square-numbers](https://github.com/pranay498/DSA-Practice/tree/master/0633-sum-of-square-numbers) |
 | [0962-maximum-width-ramp](https://github.com/pranay498/DSA-Practice/tree/master/0962-maximum-width-ramp) |
+| [2396-strictly-palindromic-number](https://github.com/pranay498/DSA-Practice/tree/master/2396-strictly-palindromic-number) |
 | [2938-separate-black-and-white-balls](https://github.com/pranay498/DSA-Practice/tree/master/2938-separate-black-and-white-balls) |
 ## Trie
 |  |
@@ -405,4 +407,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/pranay498/DSA-Practice/tree/master/1039-minimum-score-triangulation-of-polygon) |
+## Brainteaser
+|  |
+| ------- |
+| [2396-strictly-palindromic-number](https://github.com/pranay498/DSA-Practice/tree/master/2396-strictly-palindromic-number) |
 <!---LeetCode Topics End-->
