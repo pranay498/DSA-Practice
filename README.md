@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2707-extra-characters-in-a-string](https://github.com/pranay498/DSA-Practice/tree/master/2707-extra-characters-in-a-string) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/pranay498/DSA-Practice/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/pranay498/DSA-Practice/tree/master/2799-count-complete-subarrays-in-an-array) |
+| [2875-minimum-size-subarray-in-infinite-array](https://github.com/pranay498/DSA-Practice/tree/master/2875-minimum-size-subarray-in-infinite-array) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/pranay498/DSA-Practice/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/pranay498/DSA-Practice/tree/master/3375-minimum-operations-to-make-array-values-equal-to-k) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/pranay498/DSA-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2405-optimal-partition-of-string](https://github.com/pranay498/DSA-Practice/tree/master/2405-optimal-partition-of-string) |
 | [2707-extra-characters-in-a-string](https://github.com/pranay498/DSA-Practice/tree/master/2707-extra-characters-in-a-string) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/pranay498/DSA-Practice/tree/master/2799-count-complete-subarrays-in-an-array) |
+| [2875-minimum-size-subarray-in-infinite-array](https://github.com/pranay498/DSA-Practice/tree/master/2875-minimum-size-subarray-in-infinite-array) |
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/pranay498/DSA-Practice/tree/master/3085-minimum-deletions-to-make-string-k-special) |
 | [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/pranay498/DSA-Practice/tree/master/3375-minimum-operations-to-make-array-values-equal-to-k) |
 ## Design
@@ -279,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/pranay498/DSA-Practice/tree/master/0992-subarrays-with-k-different-integers) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/pranay498/DSA-Practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/pranay498/DSA-Practice/tree/master/2799-count-complete-subarrays-in-an-array) |
+| [2875-minimum-size-subarray-in-infinite-array](https://github.com/pranay498/DSA-Practice/tree/master/2875-minimum-size-subarray-in-infinite-array) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/pranay498/DSA-Practice/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 ## Knapsack Problem
 |  |
@@ -363,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/pranay498/DSA-Practice/tree/master/1930-unique-length-3-palindromic-subsequences) |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/pranay498/DSA-Practice/tree/master/2218-maximum-value-of-k-coins-from-piles) |
+| [2875-minimum-size-subarray-in-infinite-array](https://github.com/pranay498/DSA-Practice/tree/master/2875-minimum-size-subarray-in-infinite-array) |
 ## String Matching
 |  |
 | ------- |
