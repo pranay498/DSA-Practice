@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2311-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/pranay498/DSA-Practice/tree/master/2311-longest-binary-subsequence-less-than-or-equal-to-k) |
 | [2405-optimal-partition-of-string](https://github.com/pranay498/DSA-Practice/tree/master/2405-optimal-partition-of-string) |
 | [2938-separate-black-and-white-balls](https://github.com/pranay498/DSA-Practice/tree/master/2938-separate-black-and-white-balls) |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/pranay498/DSA-Practice/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/pranay498/DSA-Practice/tree/master/3085-minimum-deletions-to-make-string-k-special) |
 | [3474-lexicographically-smallest-generated-string](https://github.com/pranay498/DSA-Practice/tree/master/3474-lexicographically-smallest-generated-string) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/pranay498/DSA-Practice/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/pranay498/DSA-Practice/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/pranay498/DSA-Practice/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [2875-minimum-size-subarray-in-infinite-array](https://github.com/pranay498/DSA-Practice/tree/master/2875-minimum-size-subarray-in-infinite-array) |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/pranay498/DSA-Practice/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/pranay498/DSA-Practice/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/pranay498/DSA-Practice/tree/master/3375-minimum-operations-to-make-array-values-equal-to-k) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/pranay498/DSA-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -136,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/pranay498/DSA-Practice/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [2191-sort-the-jumbled-numbers](https://github.com/pranay498/DSA-Practice/tree/master/2191-sort-the-jumbled-numbers) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/pranay498/DSA-Practice/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/pranay498/DSA-Practice/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/pranay498/DSA-Practice/tree/master/3085-minimum-deletions-to-make-string-k-special) |
 ## Longest Increasing Subsequence
 |  |
@@ -368,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/pranay498/DSA-Practice/tree/master/1930-unique-length-3-palindromic-subsequences) |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/pranay498/DSA-Practice/tree/master/2218-maximum-value-of-k-coins-from-piles) |
 | [2875-minimum-size-subarray-in-infinite-array](https://github.com/pranay498/DSA-Practice/tree/master/2875-minimum-size-subarray-in-infinite-array) |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/pranay498/DSA-Practice/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 ## String Matching
 |  |
 | ------- |
@@ -414,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/pranay498/DSA-Practice/tree/master/1039-minimum-score-triangulation-of-polygon) |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/pranay498/DSA-Practice/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 ## Brainteaser
 |  |
 | ------- |
