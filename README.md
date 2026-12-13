@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/pranay498/DSA-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0474-ones-and-zeroes](https://github.com/pranay498/DSA-Practice/tree/master/0474-ones-and-zeroes) |
 | [0518-coin-change-ii](https://github.com/pranay498/DSA-Practice/tree/master/0518-coin-change-ii) |
+| [0525-contiguous-array](https://github.com/pranay498/DSA-Practice/tree/master/0525-contiguous-array) |
 | [0643-maximum-average-subarray-i](https://github.com/pranay498/DSA-Practice/tree/master/0643-maximum-average-subarray-i) |
 | [0746-min-cost-climbing-stairs](https://github.com/pranay498/DSA-Practice/tree/master/0746-min-cost-climbing-stairs) |
 | [0804-unique-morse-code-words](https://github.com/pranay498/DSA-Practice/tree/master/0804-unique-morse-code-words) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/pranay498/DSA-Practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0433-minimum-genetic-mutation](https://github.com/pranay498/DSA-Practice/tree/master/0433-minimum-genetic-mutation) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/pranay498/DSA-Practice/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0525-contiguous-array](https://github.com/pranay498/DSA-Practice/tree/master/0525-contiguous-array) |
 | [0804-unique-morse-code-words](https://github.com/pranay498/DSA-Practice/tree/master/0804-unique-morse-code-words) |
 | [0992-subarrays-with-k-different-integers](https://github.com/pranay498/DSA-Practice/tree/master/0992-subarrays-with-k-different-integers) |
 | [1202-smallest-string-with-swaps](https://github.com/pranay498/DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
@@ -368,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0525-contiguous-array](https://github.com/pranay498/DSA-Practice/tree/master/0525-contiguous-array) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/pranay498/DSA-Practice/tree/master/1930-unique-length-3-palindromic-subsequences) |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/pranay498/DSA-Practice/tree/master/2218-maximum-value-of-k-coins-from-piles) |
 | [2875-minimum-size-subarray-in-infinite-array](https://github.com/pranay498/DSA-Practice/tree/master/2875-minimum-size-subarray-in-infinite-array) |
