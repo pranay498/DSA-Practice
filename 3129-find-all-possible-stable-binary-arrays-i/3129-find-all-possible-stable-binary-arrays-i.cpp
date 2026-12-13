@@ -1,49 +1,39 @@
-
 class Solution {
 public:
-    int MOD = 1e9 + 7;
-    int dp[1001][1001][2];
+    int M = 1e9 + 7;
+    int t[201][201][2];
 
-    int solve(int zero, int one, int limit, int last) {
-
-        if (zero == 0) {
-            return (last == 1 && one <= limit) ? 1 : 0;
+    int solve(int onesLeft, int zerosLeft, bool lastWasOne, int limit) {
+        if(onesLeft == 0 && zerosLeft == 0) {
+            return 1;
         }
 
-        if (one == 0) {
-            return (last == 0 && zero <= limit) ? 1 : 0;
+        if(t[onesLeft][zerosLeft][lastWasOne] != -1) {
+            return t[onesLeft][zerosLeft][lastWasOne];
         }
 
-        if (dp[zero][one][last] != -1) {
-            return dp[zero][one][last];
-        }
+        int result = 0;
 
-        long long ans = 0;
-
-        if (last == 0) {
-            ans = solve(zero - 1, one, limit, 0) + solve(zero - 1, one, limit, 1);
-
-            if (zero > limit) {
-                ans -= solve(zero - limit - 1, one, limit, 1);
+        if(lastWasOne == true) { //explore 0s
+            for(int len = 1; len <= min(zerosLeft, limit); len++) {
+                result = (result + solve(onesLeft, zerosLeft - len, false, limit)) % M;
             }
-        } else {
-            ans =
-                solve(zero, one - 1, limit, 0) + solve(zero, one - 1, limit, 1);
-
-            if (one > limit) {
-                ans -= solve(zero, one - limit - 1, limit, 0);
+        } else { //explore 1s
+            for(int len = 1; len <= min(onesLeft, limit); len++) {
+                result = (result + solve(onesLeft - len, zerosLeft, true, limit)) % M;
             }
         }
 
-        return dp[zero][one][last] = (ans % MOD + MOD) % MOD;
+        return t[onesLeft][zerosLeft][lastWasOne] = result;
+
     }
 
-    int numberOfStableArrays(int num_zeros, int num_ones, int limit) {
+    int numberOfStableArrays(int zero, int one, int limit) {
+        memset(t, -1, sizeof(t));
+        int startWithOne = solve(one, zero, false, limit);
+        int startWithZero = solve(one, zero, true, limit);
 
-        memset(dp, -1, sizeof(dp));
+        return (startWithOne + startWithZero) % M;
 
-        return (solve(num_zeros, num_ones, limit, 0) +
-                solve(num_zeros, num_ones, limit, 1)) %
-               MOD;
     }
 };
