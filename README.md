@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2707-extra-characters-in-a-string](https://github.com/pranay498/DSA-Practice/tree/master/2707-extra-characters-in-a-string) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/pranay498/DSA-Practice/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [2787-ways-to-express-an-integer-as-sum-of-powers](https://github.com/pranay498/DSA-Practice/tree/master/2787-ways-to-express-an-integer-as-sum-of-powers) |
+| [3129-find-all-possible-stable-binary-arrays-i](https://github.com/pranay498/DSA-Practice/tree/master/3129-find-all-possible-stable-binary-arrays-i) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/pranay498/DSA-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Backtracking
 |  |
@@ -375,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/pranay498/DSA-Practice/tree/master/2218-maximum-value-of-k-coins-from-piles) |
 | [2875-minimum-size-subarray-in-infinite-array](https://github.com/pranay498/DSA-Practice/tree/master/2875-minimum-size-subarray-in-infinite-array) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/pranay498/DSA-Practice/tree/master/2971-find-polygon-with-the-largest-perimeter) |
+| [3129-find-all-possible-stable-binary-arrays-i](https://github.com/pranay498/DSA-Practice/tree/master/3129-find-all-possible-stable-binary-arrays-i) |
 ## String Matching
 |  |
 | ------- |
