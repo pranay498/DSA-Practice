@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0576-out-of-boundary-paths](https://github.com/pranay498/DSA-Practice/tree/master/0576-out-of-boundary-paths) |
 | [0746-min-cost-climbing-stairs](https://github.com/pranay498/DSA-Practice/tree/master/0746-min-cost-climbing-stairs) |
 | [0788-rotated-digits](https://github.com/pranay498/DSA-Practice/tree/master/0788-rotated-digits) |
+| [0935-knight-dialer](https://github.com/pranay498/DSA-Practice/tree/master/0935-knight-dialer) |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/pranay498/DSA-Practice/tree/master/1039-minimum-score-triangulation-of-polygon) |
 | [1043-partition-array-for-maximum-sum](https://github.com/pranay498/DSA-Practice/tree/master/1043-partition-array-for-maximum-sum) |
 | [1155-number-of-dice-rolls-with-target-sum](https://github.com/pranay498/DSA-Practice/tree/master/1155-number-of-dice-rolls-with-target-sum) |
