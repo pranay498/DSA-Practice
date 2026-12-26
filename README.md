@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2396-strictly-palindromic-number](https://github.com/pranay498/DSA-Practice/tree/master/2396-strictly-palindromic-number) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/pranay498/DSA-Practice/tree/master/2575-find-the-divisibility-array-of-a-string) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/pranay498/DSA-Practice/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
+| [3492-maximum-containers-on-a-ship](https://github.com/pranay498/DSA-Practice/tree/master/3492-maximum-containers-on-a-ship) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/pranay498/DSA-Practice/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Greedy
 |  |
