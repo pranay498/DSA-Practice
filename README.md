@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0633-sum-of-square-numbers](https://github.com/pranay498/DSA-Practice/tree/master/0633-sum-of-square-numbers) |
 | [0670-maximum-swap](https://github.com/pranay498/DSA-Practice/tree/master/0670-maximum-swap) |
 | [0788-rotated-digits](https://github.com/pranay498/DSA-Practice/tree/master/0788-rotated-digits) |
+| [1276-number-of-burgers-with-no-waste-of-ingredients](https://github.com/pranay498/DSA-Practice/tree/master/1276-number-of-burgers-with-no-waste-of-ingredients) |
 | [1486-xor-operation-in-an-array](https://github.com/pranay498/DSA-Practice/tree/master/1486-xor-operation-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/pranay498/DSA-Practice/tree/master/1512-number-of-good-pairs) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/pranay498/DSA-Practice/tree/master/1513-number-of-substrings-with-only-1s) |
